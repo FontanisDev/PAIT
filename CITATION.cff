@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+title: "Beyond the Wage-Labour Equilibrium: A Physics-Grounded Infrastructure Transition Plan for the Post-AI Economy"
+message: >-
+  If you use this work, please cite it using this metadata.
+type: article
+authors:
+  - given-names: Hamid
+    family-names: Salehi
+    affiliation: "Independent researcher"
+keywords:
+  - automation
+  - labour share
+  - demand bottleneck
+  - universal basic services
+  - zero marginal cost
+  - infrastructure mobilisation
+  - political risk
+  - orbital compute
+abstract: >-
+  A policy monograph arguing that the binding constraint of the post-AI
+  transition is demand realisation rather than technical capability. The paper
+  formalises the link between automation intensity and the consumption-coverage
+  ratio, rejects the "slow drift" scenario using threshold-cascade models of
+  collective action, demonstrates the physical feasibility of a guaranteed
+  material baseline from published agricultural and energy data, specifies a
+  five-to-ten-year infrastructure mobilisation phase with financing rules
+  adapted to 2026 fiscal conditions, and defines a dual-layer post-scarcity
+  economy that preserves market dynamics for positional and creative goods.
+  Published in English (PAIT_EN) and Persian (PAIT_FA) editions.
+lang: en
+available-languages:
+  - fa
+version: 1.0.0
+date-released: "2026-11-01"
+license: MIT
+repository-code: "https://github.com/FontanisDev/PAIT"
+preferred-citation:
+  type: article
+  title: "Beyond the Wage-Labour Equilibrium: A Physics-Grounded Infrastructure Transition Plan for the Post-AI Economy"
+  authors:
+    - given-names: Hamid
+      family-names: Salehi
+  year: 2026
+  notes: "PAIT monograph, Version 1.0.0"
